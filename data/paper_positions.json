@@ -19,7 +19,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -2.01,
       "unrealized_pct": -2.01,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "DELL",
@@ -40,7 +40,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -2.01,
       "unrealized_pct": -2.01,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "META",
@@ -61,7 +61,7 @@
       "last_mark_source": "bs",
       "unrealized_pnl": -17.08,
       "unrealized_pct": -17.08,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "META",
@@ -82,7 +82,7 @@
       "last_mark_source": "bs",
       "unrealized_pnl": -17.08,
       "unrealized_pct": -17.08,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "JPM",
@@ -103,7 +103,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 50.92,
       "unrealized_pct": 50.92,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "BAC",
@@ -124,7 +124,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -31.03,
       "unrealized_pct": -31.03,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "MSTR",
@@ -145,7 +145,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 34.21,
       "unrealized_pct": 34.21,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "MSTR",
@@ -166,7 +166,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 34.21,
       "unrealized_pct": 34.21,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "SNAP",
@@ -187,7 +187,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -37.04,
       "unrealized_pct": -37.04,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "SBUX",
@@ -208,7 +208,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 72.55,
       "unrealized_pct": 72.55,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "JPM",
@@ -229,7 +229,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -14.81,
       "unrealized_pct": -14.81,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "XOM",
@@ -250,7 +250,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -31.97,
       "unrealized_pct": -31.97,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "XOM",
@@ -271,7 +271,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -31.97,
       "unrealized_pct": -31.97,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "MSFT",
@@ -292,7 +292,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 0.59,
       "unrealized_pct": 0.59,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "TSLA",
@@ -313,7 +313,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 18.86,
       "unrealized_pct": 18.87,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "TSLA",
@@ -334,7 +334,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 18.86,
       "unrealized_pct": 18.87,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "META",
@@ -355,7 +355,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -46.91,
       "unrealized_pct": -46.94,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "GOOGL",
@@ -376,7 +376,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 86.48,
       "unrealized_pct": 86.46,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "AVGO",
@@ -397,7 +397,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 42.25,
       "unrealized_pct": 42.25,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "NFLX",
@@ -418,7 +418,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -38.49,
       "unrealized_pct": -38.49,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "DELL",
@@ -439,7 +439,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 59.36,
       "unrealized_pct": 59.37,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "PLTR",
@@ -460,7 +460,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -29.84,
       "unrealized_pct": -29.82,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "SMCI",
@@ -481,7 +481,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 21.04,
       "unrealized_pct": 21.04,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "SMCI",
@@ -502,7 +502,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 21.04,
       "unrealized_pct": 21.04,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "SMCI",
@@ -523,7 +523,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 21.04,
       "unrealized_pct": 21.04,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "HOOD",
@@ -544,7 +544,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 9.56,
       "unrealized_pct": 9.56,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "SOFI",
@@ -565,7 +565,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -5.0,
       "unrealized_pct": -5.0,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "BA",
@@ -586,7 +586,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -32.17,
       "unrealized_pct": -32.17,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "WMT",
@@ -607,7 +607,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 48.77,
       "unrealized_pct": 48.77,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "JPM",
@@ -628,7 +628,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -5.91,
       "unrealized_pct": -5.91,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "XOM",
@@ -649,7 +649,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -24.59,
       "unrealized_pct": -24.59,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "BABA",
@@ -670,7 +670,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -12.24,
       "unrealized_pct": -12.24,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "NIO",
@@ -691,7 +691,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -38.1,
       "unrealized_pct": -38.1,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "RIVN",
@@ -712,7 +712,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -44.59,
       "unrealized_pct": -44.59,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "LCID",
@@ -733,7 +733,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 15.38,
       "unrealized_pct": 15.38,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "LCID",
@@ -754,7 +754,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 15.38,
       "unrealized_pct": 15.38,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "SPY",
@@ -775,7 +775,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 19.02,
       "unrealized_pct": 19.02,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "SPY",
@@ -796,7 +796,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 19.02,
       "unrealized_pct": 19.02,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "SPY",
@@ -817,7 +817,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 19.02,
       "unrealized_pct": 19.02,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "QQQ",
@@ -838,7 +838,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 67.36,
       "unrealized_pct": 67.33,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "IWM",
@@ -859,7 +859,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -45.49,
       "unrealized_pct": -45.49,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "IWM",
@@ -880,7 +880,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -45.49,
       "unrealized_pct": -45.49,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "AAPL",
@@ -901,7 +901,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 13.89,
       "unrealized_pct": 13.89,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "MSFT",
@@ -922,7 +922,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 23.38,
       "unrealized_pct": 23.38,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "NVDA",
@@ -943,7 +943,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 41.37,
       "unrealized_pct": 41.38,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "NVDA",
@@ -964,7 +964,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 41.37,
       "unrealized_pct": 41.38,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "AMZN",
@@ -985,7 +985,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 64.99,
       "unrealized_pct": 64.98,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "AMZN",
@@ -1006,7 +1006,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 64.99,
       "unrealized_pct": 64.98,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "CRM",
@@ -1027,7 +1027,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -14.73,
       "unrealized_pct": -14.72,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "INTC",
@@ -1048,7 +1048,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 1.49,
       "unrealized_pct": 1.49,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "CSCO",
@@ -1069,7 +1069,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -0.0,
       "unrealized_pct": -0.0,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "CSCO",
@@ -1090,7 +1090,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -0.0,
       "unrealized_pct": -0.0,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "CSCO",
@@ -1111,7 +1111,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -0.0,
       "unrealized_pct": -0.0,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "SOFI",
@@ -1132,7 +1132,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -18.1,
       "unrealized_pct": -18.1,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "SOFI",
@@ -1153,7 +1153,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -18.1,
       "unrealized_pct": -18.1,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "SNAP",
@@ -1174,7 +1174,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -35.19,
       "unrealized_pct": -35.19,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "SNAP",
@@ -1195,7 +1195,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -35.19,
       "unrealized_pct": -35.19,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "MCD",
@@ -1216,7 +1216,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 32.69,
       "unrealized_pct": 32.69,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "MCD",
@@ -1237,7 +1237,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 32.69,
       "unrealized_pct": 32.69,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "WMT",
@@ -1258,7 +1258,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": 4.12,
       "unrealized_pct": 4.12,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "BAC",
@@ -1279,7 +1279,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -3.33,
       "unrealized_pct": -3.33,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "BABA",
@@ -1300,7 +1300,7 @@
       "last_mark_source": "chain",
       "unrealized_pnl": -21.84,
       "unrealized_pct": -21.83,
-      "marked_at": "2026-11-26T03:45:35.754441+00:00"
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "AAPL",
@@ -1316,7 +1316,12 @@
       "iv_entry": 0.2853,
       "dte_left": 6,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 4.2,
+      "last_mark_source": "chain",
+      "unrealized_pnl": -0.0,
+      "unrealized_pct": -0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "AMD",
@@ -1332,7 +1337,12 @@
       "iv_entry": 1.3629,
       "dte_left": 6,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 20.875,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "TSLA",
@@ -1348,7 +1358,12 @@
       "iv_entry": 0.7289,
       "dte_left": 6,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 10.725,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "GOOGL",
@@ -1364,7 +1379,12 @@
       "iv_entry": 0.6073,
       "dte_left": 6,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 5.475,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "GOOGL",
@@ -1380,7 +1400,12 @@
       "iv_entry": 0.6073,
       "dte_left": 6,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 5.475,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "AVGO",
@@ -1396,7 +1421,12 @@
       "iv_entry": 0.8518,
       "dte_left": 6,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 10.85,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "AVGO",
@@ -1412,7 +1442,12 @@
       "iv_entry": 0.8518,
       "dte_left": 6,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 10.85,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "CRM",
@@ -1428,7 +1463,12 @@
       "iv_entry": 0.4984,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 11.425,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "CRM",
@@ -1444,7 +1484,12 @@
       "iv_entry": 0.4984,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 11.425,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "ADBE",
@@ -1460,7 +1505,12 @@
       "iv_entry": 0.3321,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 6.325,
+      "last_mark_source": "chain",
+      "unrealized_pnl": -0.0,
+      "unrealized_pct": -0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "ADBE",
@@ -1476,7 +1526,12 @@
       "iv_entry": 0.3321,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 6.325,
+      "last_mark_source": "chain",
+      "unrealized_pnl": -0.0,
+      "unrealized_pct": -0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "ADBE",
@@ -1492,7 +1547,12 @@
       "iv_entry": 0.3321,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 6.325,
+      "last_mark_source": "chain",
+      "unrealized_pnl": -0.0,
+      "unrealized_pct": -0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "MU",
@@ -1508,7 +1568,12 @@
       "iv_entry": 1.3381,
       "dte_left": 6,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 32.05,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "MU",
@@ -1524,7 +1589,12 @@
       "iv_entry": 1.3381,
       "dte_left": 6,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 32.05,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "MU",
@@ -1540,7 +1610,12 @@
       "iv_entry": 1.3381,
       "dte_left": 6,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 32.05,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "TXN",
@@ -1556,7 +1631,12 @@
       "iv_entry": 0.8544,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 11.05,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "TXN",
@@ -1572,7 +1652,12 @@
       "iv_entry": 0.8544,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 11.05,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "TXN",
@@ -1588,7 +1673,12 @@
       "iv_entry": 0.8544,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 11.05,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "PLTR",
@@ -1604,7 +1694,12 @@
       "iv_entry": 0.7176,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 6.075,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "PLTR",
@@ -1620,7 +1715,12 @@
       "iv_entry": 0.7176,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 6.075,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "COIN",
@@ -1636,7 +1736,12 @@
       "iv_entry": 0.7604,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 5.425,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "COIN",
@@ -1652,7 +1757,12 @@
       "iv_entry": 0.7604,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 5.3,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "COIN",
@@ -1668,7 +1778,12 @@
       "iv_entry": 0.7604,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 5.425,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "MSTR",
@@ -1684,7 +1799,12 @@
       "iv_entry": 0.8344,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 5.9,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "F",
@@ -1700,7 +1820,12 @@
       "iv_entry": 0.3431,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 0.19,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "DIS",
@@ -1716,7 +1841,12 @@
       "iv_entry": 0.2944,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 1.96,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "DIS",
@@ -1732,7 +1862,12 @@
       "iv_entry": 0.2944,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 1.96,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "NKE",
@@ -1748,7 +1883,12 @@
       "iv_entry": 0.535,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 0.95,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "NKE",
@@ -1764,7 +1904,12 @@
       "iv_entry": 0.535,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 0.95,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "NKE",
@@ -1780,7 +1925,12 @@
       "iv_entry": 0.535,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 0.95,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "MCD",
@@ -1796,7 +1946,12 @@
       "iv_entry": 0.299,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 3.65,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "WMT",
@@ -1812,7 +1967,12 @@
       "iv_entry": 0.2482,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 2.13,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "CVX",
@@ -1828,7 +1988,12 @@
       "iv_entry": 0.2983,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 3.165,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "CVX",
@@ -1844,7 +2009,12 @@
       "iv_entry": 0.2983,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 3.165,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "PFE",
@@ -1860,7 +2030,12 @@
       "iv_entry": 0.2742,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 0.445,
+      "last_mark_source": "chain",
+      "unrealized_pnl": -0.0,
+      "unrealized_pct": -0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "PFE",
@@ -1876,7 +2051,12 @@
       "iv_entry": 0.2742,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 0.445,
+      "last_mark_source": "chain",
+      "unrealized_pnl": -0.0,
+      "unrealized_pct": -0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "PFE",
@@ -1892,7 +2072,12 @@
       "iv_entry": 0.2742,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 0.445,
+      "last_mark_source": "chain",
+      "unrealized_pnl": -0.0,
+      "unrealized_pct": -0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "BABA",
@@ -1908,7 +2093,12 @@
       "iv_entry": 0.5213,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 2.545,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "RIVN",
@@ -1924,7 +2114,12 @@
       "iv_entry": 0.7541,
       "dte_left": 8,
       "days_held": 0,
-      "last_mark_date": "2026-11-25"
+      "last_mark_date": "2026-11-25",
+      "last_mark": 0.37,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
     },
     {
       "symbol": "LCID",
@@ -1939,6 +2134,731 @@
       "qty": 6.6667,
       "iv_entry": 1.1369,
       "dte_left": 8,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25",
+      "last_mark": 0.15,
+      "last_mark_source": "chain",
+      "unrealized_pnl": 0.0,
+      "unrealized_pct": 0.0,
+      "marked_at": "2026-11-27T03:46:52.247742+00:00"
+    },
+    {
+      "symbol": "MSFT",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 490.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 489.93,
+      "entry_price": 11.55,
+      "qty": 0.0866,
+      "iv_entry": 0.3851,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "NVDA",
+      "strategy": "ensemble",
+      "kind": "put",
+      "strike": 149.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 149.3,
+      "entry_price": 8.125,
+      "qty": 0.1231,
+      "iv_entry": 1.2724,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "AMD",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 405.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 406.03,
+      "entry_price": 25.025,
+      "qty": 0.04,
+      "iv_entry": 1.3629,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "AMD",
+      "strategy": "ensemble",
+      "kind": "put",
+      "strike": 405.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 406.03,
+      "entry_price": 25.025,
+      "qty": 0.04,
+      "iv_entry": 1.3629,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "AMZN",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 245.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 244.43,
+      "entry_price": 7.0,
+      "qty": 0.1429,
+      "iv_entry": 0.4678,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "NFLX",
+      "strategy": "sma_cross",
+      "kind": "put",
+      "strike": 59.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 59.41,
+      "entry_price": 1.28,
+      "qty": 0.7812,
+      "iv_entry": 0.3297,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "NFLX",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 59.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 59.41,
+      "entry_price": 1.28,
+      "qty": 0.7812,
+      "iv_entry": 0.3297,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "ORCL",
+      "strategy": "sma_cross",
+      "kind": "put",
+      "strike": 104.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 103.88,
+      "entry_price": 5.025,
+      "qty": 0.199,
+      "iv_entry": 0.8648,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "ORCL",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 104.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 103.88,
+      "entry_price": 5.025,
+      "qty": 0.199,
+      "iv_entry": 0.8648,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "ORCL",
+      "strategy": "ensemble",
+      "kind": "put",
+      "strike": 104.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 103.88,
+      "entry_price": 5.025,
+      "qty": 0.199,
+      "iv_entry": 0.8648,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "QCOM",
+      "strategy": "sma_cross",
+      "kind": "put",
+      "strike": 167.5,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 168.66,
+      "entry_price": 6.6,
+      "qty": 0.1515,
+      "iv_entry": 0.8219,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "QCOM",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 167.5,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 168.66,
+      "entry_price": 6.6,
+      "qty": 0.1515,
+      "iv_entry": 0.8219,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "QCOM",
+      "strategy": "ensemble",
+      "kind": "put",
+      "strike": 167.5,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 168.66,
+      "entry_price": 6.6,
+      "qty": 0.1515,
+      "iv_entry": 0.8219,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "ARM",
+      "strategy": "sma_cross",
+      "kind": "put",
+      "strike": 162.5,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 161.51,
+      "entry_price": 10.85,
+      "qty": 0.0922,
+      "iv_entry": 1.2426,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "ARM",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 162.5,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 161.51,
+      "entry_price": 10.85,
+      "qty": 0.0922,
+      "iv_entry": 1.2426,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "ARM",
+      "strategy": "ensemble",
+      "kind": "put",
+      "strike": 162.5,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 161.51,
+      "entry_price": 10.85,
+      "qty": 0.0922,
+      "iv_entry": 1.2426,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "HOOD",
+      "strategy": "sma_cross",
+      "kind": "put",
+      "strike": 66.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 65.78,
+      "entry_price": 3.25,
+      "qty": 0.3077,
+      "iv_entry": 0.774,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "HOOD",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 66.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 65.78,
+      "entry_price": 3.25,
+      "qty": 0.3077,
+      "iv_entry": 0.774,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "UBER",
+      "strategy": "sma_cross",
+      "kind": "put",
+      "strike": 66.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 66.35,
+      "entry_price": 1.3,
+      "qty": 0.7692,
+      "iv_entry": 0.3611,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "UBER",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 66.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 66.35,
+      "entry_price": 1.3,
+      "qty": 0.7692,
+      "iv_entry": 0.3611,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "UBER",
+      "strategy": "ensemble",
+      "kind": "put",
+      "strike": 66.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 66.35,
+      "entry_price": 1.3,
+      "qty": 0.7692,
+      "iv_entry": 0.3611,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "SHOP",
+      "strategy": "sma_cross",
+      "kind": "put",
+      "strike": 133.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 133.4,
+      "entry_price": 5.95,
+      "qty": 0.1681,
+      "iv_entry": 0.7091,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "SHOP",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 133.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 133.4,
+      "entry_price": 5.95,
+      "qty": 0.1681,
+      "iv_entry": 0.7091,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "SHOP",
+      "strategy": "ensemble",
+      "kind": "put",
+      "strike": 133.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 133.4,
+      "entry_price": 5.95,
+      "qty": 0.1681,
+      "iv_entry": 0.7091,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "PYPL",
+      "strategy": "sma_cross",
+      "kind": "put",
+      "strike": 58.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 57.81,
+      "entry_price": 1.33,
+      "qty": 0.7519,
+      "iv_entry": 0.3748,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "PYPL",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 58.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 57.81,
+      "entry_price": 1.33,
+      "qty": 0.7519,
+      "iv_entry": 0.3748,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "PYPL",
+      "strategy": "ensemble",
+      "kind": "put",
+      "strike": 58.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 57.81,
+      "entry_price": 1.33,
+      "qty": 0.7519,
+      "iv_entry": 0.3748,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "GM",
+      "strategy": "sma_cross",
+      "kind": "put",
+      "strike": 84.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 83.99,
+      "entry_price": 1.865,
+      "qty": 0.5362,
+      "iv_entry": 0.4416,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "GM",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 84.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 83.99,
+      "entry_price": 1.865,
+      "qty": 0.5362,
+      "iv_entry": 0.4416,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "GM",
+      "strategy": "ensemble",
+      "kind": "put",
+      "strike": 84.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 83.99,
+      "entry_price": 1.865,
+      "qty": 0.5362,
+      "iv_entry": 0.4416,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "BA",
+      "strategy": "sma_cross",
+      "kind": "put",
+      "strike": 165.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 164.53,
+      "entry_price": 3.675,
+      "qty": 0.2721,
+      "iv_entry": 0.3172,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "BA",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 165.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 164.53,
+      "entry_price": 3.675,
+      "qty": 0.2721,
+      "iv_entry": 0.3172,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "DIS",
+      "strategy": "sma_cross",
+      "kind": "call",
+      "strike": 126.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 125.6,
+      "entry_price": 1.96,
+      "qty": 0.5102,
+      "iv_entry": 0.2944,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "DIS",
+      "strategy": "macd_trend",
+      "kind": "call",
+      "strike": 126.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 125.6,
+      "entry_price": 1.96,
+      "qty": 0.5102,
+      "iv_entry": 0.2944,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "DIS",
+      "strategy": "ensemble",
+      "kind": "call",
+      "strike": 126.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 125.6,
+      "entry_price": 1.96,
+      "qty": 0.5102,
+      "iv_entry": 0.2944,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "SBUX",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 108.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 107.74,
+      "entry_price": 2.09,
+      "qty": 0.4785,
+      "iv_entry": 0.3652,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "MCD",
+      "strategy": "sma_cross",
+      "kind": "call",
+      "strike": 282.5,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 283.5,
+      "entry_price": 3.65,
+      "qty": 0.274,
+      "iv_entry": 0.299,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "MCD",
+      "strategy": "macd_trend",
+      "kind": "call",
+      "strike": 282.5,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 283.5,
+      "entry_price": 3.65,
+      "qty": 0.274,
+      "iv_entry": 0.299,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "CVX",
+      "strategy": "ensemble",
+      "kind": "put",
+      "strike": 210.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 210.95,
+      "entry_price": 3.165,
+      "qty": 0.316,
+      "iv_entry": 0.2983,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "NIO",
+      "strategy": "sma_cross",
+      "kind": "put",
+      "strike": 2.5,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 2.69,
+      "entry_price": 0.065,
+      "qty": 15.3846,
+      "iv_entry": 0.6318,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "NIO",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 2.5,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 2.69,
+      "entry_price": 0.065,
+      "qty": 15.3846,
+      "iv_entry": 0.6318,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "RIVN",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 11.5,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 11.71,
+      "entry_price": 0.37,
+      "qty": 2.7027,
+      "iv_entry": 0.7541,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "QQQ",
+      "strategy": "sma_cross",
+      "kind": "put",
+      "strike": 634.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 633.93,
+      "entry_price": 15.75,
+      "qty": 0.0635,
+      "iv_entry": 0.4778,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "QQQ",
+      "strategy": "macd_trend",
+      "kind": "put",
+      "strike": 634.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 633.93,
+      "entry_price": 15.75,
+      "qty": 0.0635,
+      "iv_entry": 0.4778,
+      "dte_left": 7,
+      "days_held": 0,
+      "last_mark_date": "2026-11-25"
+    },
+    {
+      "symbol": "IWM",
+      "strategy": "sma_cross",
+      "kind": "put",
+      "strike": 269.0,
+      "expiry": "2026-12-04",
+      "price_source": "chain",
+      "entry_date": "2026-11-25",
+      "entry_underlying": 268.87,
+      "entry_price": 4.11,
+      "qty": 0.2433,
+      "iv_entry": 0.3124,
+      "dte_left": 7,
       "days_held": 0,
       "last_mark_date": "2026-11-25"
     }
