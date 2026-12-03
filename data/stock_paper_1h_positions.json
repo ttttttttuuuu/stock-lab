@@ -8,12 +8,12 @@
       "entry_ts": "2026-11-27 11:00:00-05:00",
       "entry_price": 168.19,
       "shares": 0.594566,
-      "bars_held": 18,
-      "last_mark_ts": "2026-12-01 15:00:00-05:00",
-      "last_mark": 179.485,
-      "unrealized_pnl": 6.72,
-      "unrealized_pct": 6.72,
-      "marked_at": "2026-12-02T17:07:13.504699+00:00"
+      "bars_held": 25,
+      "last_mark_ts": "2026-12-02 15:00:00-05:00",
+      "last_mark": 173.82,
+      "unrealized_pnl": 3.35,
+      "unrealized_pct": 3.35,
+      "marked_at": "2026-12-03T21:16:45.792954+00:00"
     },
     {
       "key": "INTC|ut_bot",
@@ -23,27 +23,12 @@
       "entry_ts": "2026-11-27 11:00:00-05:00",
       "entry_price": 56.265,
       "shares": 1.777304,
-      "bars_held": 18,
-      "last_mark_ts": "2026-12-01 15:00:00-05:00",
-      "last_mark": 62.51,
-      "unrealized_pnl": 11.1,
-      "unrealized_pct": 11.1,
-      "marked_at": "2026-12-02T17:07:13.504699+00:00"
-    },
-    {
-      "key": "PLTR|macd_trend",
-      "symbol": "PLTR",
-      "strategy": "macd_trend",
-      "side": "long",
-      "entry_ts": "2026-11-27 11:00:00-05:00",
-      "entry_price": 172.19,
-      "shares": 0.580754,
-      "bars_held": 18,
-      "last_mark_ts": "2026-12-01 15:00:00-05:00",
-      "last_mark": 180.64,
-      "unrealized_pnl": 4.91,
-      "unrealized_pct": 4.91,
-      "marked_at": "2026-12-02T17:07:13.504699+00:00"
+      "bars_held": 25,
+      "last_mark_ts": "2026-12-02 15:00:00-05:00",
+      "last_mark": 60.49,
+      "unrealized_pnl": 7.51,
+      "unrealized_pct": 7.51,
+      "marked_at": "2026-12-03T21:16:45.792954+00:00"
     },
     {
       "key": "ARM|ttm_squeeze",
@@ -53,12 +38,12 @@
       "entry_ts": "2026-11-30 09:00:00-05:00",
       "entry_price": 172.6879,
       "shares": 0.579079,
-      "bars_held": 13,
-      "last_mark_ts": "2026-12-01 15:00:00-05:00",
-      "last_mark": 179.485,
-      "unrealized_pnl": 3.94,
-      "unrealized_pct": 3.94,
-      "marked_at": "2026-12-02T17:07:13.504699+00:00"
+      "bars_held": 20,
+      "last_mark_ts": "2026-12-02 15:00:00-05:00",
+      "last_mark": 173.82,
+      "unrealized_pnl": 0.66,
+      "unrealized_pct": 0.66,
+      "marked_at": "2026-12-03T21:16:45.792954+00:00"
     },
     {
       "key": "MU|ttm_squeeze",
@@ -68,12 +53,12 @@
       "entry_ts": "2026-11-30 10:00:00-05:00",
       "entry_price": 686.435,
       "shares": 0.14568,
-      "bars_held": 12,
-      "last_mark_ts": "2026-12-01 15:00:00-05:00",
-      "last_mark": 732.0,
-      "unrealized_pnl": 6.64,
-      "unrealized_pct": 6.64,
-      "marked_at": "2026-12-02T17:07:13.504699+00:00"
+      "bars_held": 19,
+      "last_mark_ts": "2026-12-02 15:00:00-05:00",
+      "last_mark": 720.0,
+      "unrealized_pnl": 4.89,
+      "unrealized_pct": 4.89,
+      "marked_at": "2026-12-03T21:16:45.792954+00:00"
     },
     {
       "key": "INTC|sma_cross",
@@ -83,27 +68,57 @@
       "entry_ts": "2026-12-01 10:00:00-05:00",
       "entry_price": 61.1265,
       "shares": 1.635952,
-      "bars_held": 5,
-      "last_mark_ts": "2026-12-01 15:00:00-05:00",
-      "last_mark": 62.51,
-      "unrealized_pnl": 2.26,
-      "unrealized_pct": 2.26,
-      "marked_at": "2026-12-02T17:07:13.504699+00:00"
+      "bars_held": 12,
+      "last_mark_ts": "2026-12-02 15:00:00-05:00",
+      "last_mark": 60.49,
+      "unrealized_pnl": -1.04,
+      "unrealized_pct": -1.04,
+      "marked_at": "2026-12-03T21:16:45.792954+00:00"
+    },
+    {
+      "key": "AVGO|ensemble",
+      "symbol": "AVGO",
+      "strategy": "ensemble",
+      "side": "long",
+      "entry_ts": "2026-12-02 09:00:00-05:00",
+      "entry_price": 336.89,
+      "shares": 0.296833,
+      "bars_held": 6,
+      "last_mark_ts": "2026-12-02 15:00:00-05:00",
+      "last_mark": 340.29,
+      "unrealized_pnl": 1.01,
+      "unrealized_pct": 1.01,
+      "marked_at": "2026-12-03T21:16:45.792954+00:00"
     },
     {
       "key": "PLTR|ensemble",
       "symbol": "PLTR",
       "strategy": "ensemble",
       "side": "long",
-      "entry_ts": "2026-12-01 15:00:00-05:00",
-      "entry_price": 180.64,
-      "shares": 0.553587,
-      "bars_held": 0,
-      "last_mark_ts": "2026-12-01 15:00:00-05:00",
-      "last_mark": 180.64,
-      "unrealized_pnl": 0.0,
-      "unrealized_pct": 0.0,
-      "marked_at": "2026-12-02T17:07:13.504699+00:00"
+      "entry_ts": "2026-12-02 13:00:00-05:00",
+      "entry_price": 181.66,
+      "shares": 0.550479,
+      "bars_held": 2,
+      "last_mark_ts": "2026-12-02 15:00:00-05:00",
+      "last_mark": 183.87,
+      "unrealized_pnl": 1.22,
+      "unrealized_pct": 1.22,
+      "marked_at": "2026-12-03T21:16:45.792954+00:00"
+    },
+    {
+      "key": "PLTR|macd_trend",
+      "symbol": "PLTR",
+      "strategy": "macd_trend",
+      "side": "long",
+      "entry_ts": "2026-12-02 10:00:00-05:00",
+      "entry_price": 182.17,
+      "shares": 0.548938,
+      "bars_held": 5,
+      "last_mark_ts": "2026-12-02 15:00:00-05:00",
+      "last_mark": 183.87,
+      "unrealized_pnl": 0.93,
+      "unrealized_pct": 0.93,
+      "marked_at": "2026-12-03T21:16:45.792954+00:00"
     }
   ],
   "pairs": [
@@ -160,7 +175,7 @@
   ],
   "selected_on": "2026-11-27",
   "eval_ts": {
-    "ARM|ensemble": "2026-12-01 15:00:00-05:00",
+    "ARM|ensemble": "2026-12-02 15:00:00-05:00",
     "ARM|macd_trend": "2026-11-25 15:00:00-05:00",
     "ARM|supertrend": "2026-11-11 15:00:00-05:00",
     "ARM|ut_bot": "2026-11-19 15:00:00-05:00",
@@ -171,12 +186,12 @@
     "SMCI|macd_trend": "2026-10-21 15:00:00-04:00",
     "SMCI|sma_cross": "2026-09-24 15:00:00-04:00",
     "DELL|ensemble": "2026-11-27 15:00:00-05:00",
-    "INTC|ensemble": "2026-12-01 15:00:00-05:00",
+    "INTC|ensemble": "2026-12-02 15:00:00-05:00",
     "INTC|natural_trade": "2026-10-06 15:00:00-04:00",
-    "INTC|ut_bot": "2026-12-01 15:00:00-05:00",
+    "INTC|ut_bot": "2026-12-02 15:00:00-05:00",
     "LCID|bb_breakout": "2026-10-14 15:00:00-04:00",
     "NVDA|macd_trend": "2026-10-21 15:00:00-04:00",
-    "PLTR|macd_trend": "2026-12-01 15:00:00-05:00",
+    "PLTR|macd_trend": "2026-12-02 15:00:00-05:00",
     "AMD|ensemble": "2026-10-27 15:00:00-04:00",
     "INTC|ttm_squeeze": "2026-11-10 15:00:00-05:00",
     "META|sma_cross": "2026-10-15 15:00:00-04:00",
@@ -185,15 +200,15 @@
     "SHOP|macd_trend": "2026-10-28 15:00:00-04:00",
     "INTC|supertrend": "2026-11-04 15:00:00-05:00",
     "ARM|sma_cross": "2026-11-27 15:00:00-05:00",
-    "INTC|sma_cross": "2026-12-01 15:00:00-05:00",
+    "INTC|sma_cross": "2026-12-02 15:00:00-05:00",
     "MU|supertrend": "2026-11-11 15:00:00-05:00",
-    "ARM|ttm_squeeze": "2026-12-01 15:00:00-05:00",
-    "MSTR|natural_trade": "2026-12-01 15:00:00-05:00",
-    "MU|ttm_squeeze": "2026-12-01 15:00:00-05:00",
+    "ARM|ttm_squeeze": "2026-12-02 15:00:00-05:00",
+    "MSTR|natural_trade": "2026-12-02 15:00:00-05:00",
+    "MU|ttm_squeeze": "2026-12-02 15:00:00-05:00",
     "ORCL|macd_trend": "2026-11-27 15:00:00-05:00",
     "PLTR|ttm_squeeze": "2026-11-27 15:00:00-05:00",
-    "AVGO|ensemble": "2026-12-01 15:00:00-05:00",
-    "PLTR|ensemble": "2026-12-01 15:00:00-05:00"
+    "AVGO|ensemble": "2026-12-02 15:00:00-05:00",
+    "PLTR|ensemble": "2026-12-02 15:00:00-05:00"
   },
   "generations": [
     {
@@ -795,49 +810,49 @@
       {
         "symbol": "DELL",
         "strategy": "macd_trend",
-        "pnl": 9.22,
+        "pnl": 10.5,
         "trades": 2
       },
       {
         "symbol": "DELL",
         "strategy": "ensemble",
-        "pnl": 10.33,
-        "trades": 1
+        "pnl": 12.24,
+        "trades": 2
       },
       {
         "symbol": "ARM",
         "strategy": "ttm_squeeze",
-        "pnl": -0.69,
+        "pnl": -4.01,
         "trades": 3
       },
       {
         "symbol": "PLTR",
         "strategy": "macd_trend",
-        "pnl": 6.63,
+        "pnl": 8.42,
         "trades": 2
       },
       {
         "symbol": "ORCL",
         "strategy": "macd_trend",
-        "pnl": -0.52,
-        "trades": 2
+        "pnl": -2.6,
+        "trades": 3
       },
       {
         "symbol": "ARM",
         "strategy": "macd_trend",
-        "pnl": 11.37,
-        "trades": 3
+        "pnl": 8.31,
+        "trades": 4
       },
       {
         "symbol": "PLTR",
         "strategy": "ttm_squeeze",
-        "pnl": 7.95,
+        "pnl": 9.88,
         "trades": 1
       },
       {
         "symbol": "MU",
         "strategy": "ttm_squeeze",
-        "pnl": -5.26,
+        "pnl": -7.01,
         "trades": 3
       },
       {
@@ -849,10 +864,10 @@
       {
         "symbol": "ARM",
         "strategy": "sma_cross",
-        "pnl": 3.21,
+        "pnl": -0.16,
         "trades": 2
       }
     ],
-    "total": 32.49
+    "total": 25.82
   }
 }
