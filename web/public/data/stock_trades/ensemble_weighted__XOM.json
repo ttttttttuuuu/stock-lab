@@ -1,1 +1,1 @@
-[{"symbol": "XOM", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2024-11-22", "entry_price": 121.79, "shares": 0.821085, "exit_date": "2024-11-26", "exit_price": 117.97, "exit_reason": "signal_off", "pnl": -3.14, "pnl_pct": -3.14, "hold_days": 2}]
+[{"symbol": "XOM", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2025-01-07", "entry_price": 108.75, "shares": 0.91954, "exit_date": "2025-01-08", "exit_price": 106.93, "exit_reason": "signal_off", "pnl": -1.67, "pnl_pct": -1.67, "hold_days": 1}]

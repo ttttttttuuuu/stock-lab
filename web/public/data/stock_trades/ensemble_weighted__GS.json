@@ -1,1 +1,1 @@
-[{"symbol": "GS", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2024-11-22", "entry_price": 602.78, "shares": 0.165898, "exit_date": "2024-12-09", "exit_price": 594.12, "exit_reason": "time_stop", "pnl": -1.44, "pnl_pct": -1.44, "hold_days": 10}]
+[{"symbol": "GS", "strategy": "ensemble_weighted", "side": "short", "entry_date": "2024-12-05", "entry_price": 596.8, "shares": 0.16756, "exit_date": "2024-12-09", "exit_price": 594.12, "exit_reason": "signal_off", "pnl": 0.45, "pnl_pct": 0.45, "hold_days": 2}]

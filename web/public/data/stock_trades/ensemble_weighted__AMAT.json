@@ -1,1 +1,1 @@
-[{"symbol": "AMAT", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2024-11-22", "entry_price": 174.88, "shares": 0.571821, "exit_date": "2024-11-29", "exit_price": 174.71, "exit_reason": "signal_off", "pnl": -0.1, "pnl_pct": -0.1, "hold_days": 4}]
+[{"symbol": "AMAT", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2024-12-05", "entry_price": 172.03, "shares": 0.581294, "exit_date": "2024-12-09", "exit_price": 171.86, "exit_reason": "signal_off", "pnl": -0.1, "pnl_pct": -0.1, "hold_days": 2}]

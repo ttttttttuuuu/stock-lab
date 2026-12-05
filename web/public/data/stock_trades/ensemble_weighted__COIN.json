@@ -1,1 +1,1 @@
-[]
+[{"symbol": "COIN", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2024-12-05", "entry_price": 320.57, "shares": 0.311944, "exit_date": "2024-12-10", "exit_price": 302.42, "exit_reason": "stop_loss", "pnl": -5.66, "pnl_pct": -5.66, "hold_days": 3}, {"symbol": "COIN", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2024-12-11", "entry_price": 313.81, "shares": 0.318664, "exit_date": "2024-12-18", "exit_price": 279.86, "exit_reason": "signal_off", "pnl": -10.82, "pnl_pct": -10.82, "hold_days": 5}]

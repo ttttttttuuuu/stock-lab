@@ -1,1 +1,1 @@
-[]
+[{"symbol": "MRVL", "strategy": "ensemble_weighted", "side": "short", "entry_date": "2024-11-29", "entry_price": 92.69, "shares": 1.078865, "exit_date": "2024-12-02", "exit_price": 96.86, "exit_reason": "signal_off", "pnl": -4.5, "pnl_pct": -4.5, "hold_days": 1}]

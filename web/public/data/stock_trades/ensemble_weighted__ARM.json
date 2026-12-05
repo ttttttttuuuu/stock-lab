@@ -1,1 +1,1 @@
-[]
+[{"symbol": "ARM", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2024-12-05", "entry_price": 137.95, "shares": 0.7249, "exit_date": "2024-12-11", "exit_price": 143.16, "exit_reason": "signal_off", "pnl": 3.78, "pnl_pct": 3.78, "hold_days": 4}]

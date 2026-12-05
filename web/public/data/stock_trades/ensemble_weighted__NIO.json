@@ -1,1 +1,1 @@
-[{"symbol": "NIO", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2024-11-25", "entry_price": 4.67, "shares": 21.413276, "exit_date": "2024-11-26", "exit_price": 4.31, "exit_reason": "signal_off", "pnl": -7.71, "pnl_pct": -7.71, "hold_days": 1}]
+[{"symbol": "NIO", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2024-12-10", "entry_price": 4.77, "shares": 20.964361, "exit_date": "2024-12-13", "exit_price": 4.51, "exit_reason": "stop_loss", "pnl": -5.45, "pnl_pct": -5.45, "hold_days": 3}]

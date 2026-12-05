@@ -1,1 +1,1 @@
-[]
+[{"symbol": "TLT", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2024-11-29", "entry_price": 93.97, "shares": 1.064169, "exit_date": "2024-12-04", "exit_price": 94.06, "exit_reason": "signal_off", "pnl": 0.1, "pnl_pct": 0.1, "hold_days": 3}]

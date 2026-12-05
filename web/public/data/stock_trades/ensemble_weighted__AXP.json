@@ -1,1 +1,1 @@
-[]
+[{"symbol": "AXP", "strategy": "ensemble_weighted", "side": "short", "entry_date": "2024-11-29", "entry_price": 304.68, "shares": 0.328213, "exit_date": "2024-12-02", "exit_price": 302.26, "exit_reason": "signal_off", "pnl": 0.79, "pnl_pct": 0.79, "hold_days": 1}]

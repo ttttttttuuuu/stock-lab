@@ -1,1 +1,1 @@
-[]
+[{"symbol": "SHOP", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2025-01-28", "entry_price": 117.45, "shares": 0.851426, "exit_date": "2025-01-29", "exit_price": 116.59, "exit_reason": "signal_off", "pnl": -0.73, "pnl_pct": -0.73, "hold_days": 1}]

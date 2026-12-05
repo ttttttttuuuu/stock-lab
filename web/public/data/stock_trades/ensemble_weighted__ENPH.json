@@ -1,1 +1,1 @@
-[{"symbol": "ENPH", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2024-11-21", "entry_price": 63.57, "shares": 1.573069, "exit_date": "2024-11-25", "exit_price": 71.91, "exit_reason": "signal_off", "pnl": 13.12, "pnl_pct": 13.12, "hold_days": 2}]
+[{"symbol": "ENPH", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2024-12-03", "entry_price": 73.26, "shares": 1.365001, "exit_date": "2024-12-06", "exit_price": 71.56, "exit_reason": "signal_off", "pnl": -2.32, "pnl_pct": -2.32, "hold_days": 3}]

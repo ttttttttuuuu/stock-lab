@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T04:43:36.968364+00:00",
-  "note": "weekly evolve 2026-11-28: 1 promotion(s)",
+  "updated_at": "2026-12-05T04:19:38.353271+00:00",
+  "note": "weekly evolve 2026-12-05: 1 promotion(s)",
   "strategy_params": {
     "sma_cross": {
       "fast": 5,
@@ -17,8 +17,8 @@
       "signal": 9
     },
     "bb_breakout": {
-      "k": 2.5,
-      "n": 10
+      "n": 10,
+      "k": 2.5
     },
     "supertrend": {
       "period": 20,
@@ -64,8 +64,8 @@
       -0.07
     ],
     "ut_bot": [
-      0.15,
-      -0.07
+      0.08,
+      -0.04
     ],
     "ttm_squeeze": [
       0.1,

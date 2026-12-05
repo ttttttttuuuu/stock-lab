@@ -1,1 +1,1 @@
-[{"symbol": "XPEV", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2024-12-06", "entry_price": 12.5, "shares": 8.0, "exit_date": "2024-12-09", "exit_price": 14.13, "exit_reason": "signal_off", "pnl": 13.04, "pnl_pct": 13.04, "hold_days": 1}]
+[{"symbol": "XPEV", "strategy": "ensemble_weighted", "side": "long", "entry_date": "2024-11-29", "entry_price": 12.05, "shares": 8.298755, "exit_date": "2024-12-02", "exit_price": 12.69, "exit_reason": "signal_off", "pnl": 5.31, "pnl_pct": 5.31, "hold_days": 1}]
