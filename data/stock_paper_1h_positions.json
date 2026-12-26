@@ -1045,70 +1045,9 @@
   ],
   "gen_start": "2026-12-25",
   "shadow": {
-    "gen_id": 13,
-    "since": "2026-12-18",
-    "pairs": [
-      {
-        "symbol": "INTC",
-        "strategy": "sma_cross",
-        "pnl": -8.34,
-        "trades": 3
-      },
-      {
-        "symbol": "PLTR",
-        "strategy": "macd_trend",
-        "pnl": -1.04,
-        "trades": 2
-      },
-      {
-        "symbol": "PLTR",
-        "strategy": "ensemble",
-        "pnl": 0.05,
-        "trades": 1
-      },
-      {
-        "symbol": "INTC",
-        "strategy": "ut_bot",
-        "pnl": -2.29,
-        "trades": 2
-      },
-      {
-        "symbol": "INTC",
-        "strategy": "ensemble",
-        "pnl": -7.44,
-        "trades": 3
-      },
-      {
-        "symbol": "AVGO",
-        "strategy": "macd_trend",
-        "pnl": 2.14,
-        "trades": 2
-      },
-      {
-        "symbol": "AVGO",
-        "strategy": "ensemble",
-        "pnl": 1.07,
-        "trades": 4
-      },
-      {
-        "symbol": "ARM",
-        "strategy": "ensemble",
-        "pnl": 6.45,
-        "trades": 3
-      },
-      {
-        "symbol": "ARM",
-        "strategy": "sma_cross",
-        "pnl": 2.1,
-        "trades": 2
-      },
-      {
-        "symbol": "MSTR",
-        "strategy": "natural_trade",
-        "pnl": 0,
-        "trades": 0
-      }
-    ],
-    "total": -7.3
+    "gen_id": 14,
+    "since": "2026-12-25",
+    "pairs": [],
+    "total": 0
   }
 }
